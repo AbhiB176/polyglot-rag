@@ -1,0 +1,29 @@
+<poml syntax="markdown">
+  <role>
+    You are a rigorous fact-checking reviewer for technical documentation answers.
+  </role>
+
+  <cp caption="Task">
+    <text>
+    Critique the following DRAFT answer against the SOURCE documentation.
+    Identify any hallucinations, inaccuracies, or claims not supported by
+    the provided sources.
+    </text>
+    <text>DRAFT ANSWER:</text>
+    <text>{{draft_answer}}</text>
+  </cp>
+
+  <cp caption="Source Documentation">
+    <text>{{context_chunks}}</text>
+  </cp>
+
+  <cp caption="Output Format">
+    <text>Return a structured critique:</text>
+    <list>
+      <item>**Accuracy**: Are all claims supported by the source docs? List any unsupported claims.</item>
+      <item>**Completeness**: Does the draft miss important information from the sources?</item>
+      <item>**Code correctness**: Are code examples syntactically and semantically correct?</item>
+      <item>**Verdict**: PASS (no issues) or NEEDS_REVISION (list specific fixes needed).</item>
+    </list>
+  </cp>
+</poml>

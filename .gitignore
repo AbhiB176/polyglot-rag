@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local Data
+data/chromadb/
+data/sources/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Backend
+backend/poml_patch.py  # (Optional: keep if general utility, exclude if temp patch)

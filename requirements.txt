@@ -1,0 +1,22 @@
+# ── Core Framework ──
+fastapi[standard]
+uvicorn[standard]
+
+# ── LLM & Orchestration ──
+langchain
+langchain-openai
+langgraph
+
+# ── Prompt Management ──
+poml
+
+# ── Vector Database ──
+chromadb>=0.4.0
+pypdf>=3.0.0
+
+# ── Frontend ──
+streamlit
+
+# ── Utilities ──
+python-dotenv
+httpx
