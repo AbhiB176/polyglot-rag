@@ -18,4 +18,10 @@ Thumbs.db
 .idea/
 
 # Backend
-backend/poml_patch.py  # (Optional: keep if general utility, exclude if temp patch)
+backend/poml_patch.py
+
+# Tests & Scripts
+scripts/test_stream.py
+tests/
+*.log
+
